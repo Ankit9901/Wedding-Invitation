@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Himanshu & Kavya – Wedding Invitation</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:wght@400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--cream:#f6eada;--paper:#faecdf;--wine:#6a2005;--wine2:#6a2005;--gold:#bd976c;--ink:#351b02;--on-wine:#f6eada;--rose:#6a2005;--leaf:#2f5d3a;--hd:#6a2005;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--cream);color:var(--ink);font-family:'Cormorant Garamond',Georgia,serif;font-size:18px;text-align:center;overflow-x:hidden}
+#petals{position:fixed;inset:0;pointer-events:none;z-index:50}
+.cin{font-family:'Cinzel',serif;letter-spacing:.12em;text-transform:uppercase}
+section{padding:44px 20px;max-width:520px;margin:0 auto;position:relative}
+.dark{background:var(--wine);color:var(--on-wine);max-width:none}
+.dark>div{max-width:480px;margin:0 auto}
+h2{font-family:'Cinzel',serif;font-weight:600;font-size:1.15rem;letter-spacing:.14em;text-transform:uppercase;margin:0 0 20px}
+.hero{background:var(--cream);padding:24px 20px 10px;max-width:520px;margin:0 auto}
+.arch{background:linear-gradient(#320b02,#4a1403);color:var(--on-wine);border:4px solid var(--gold);border-radius:200px 200px 0 0;padding:70px 20px 40px;box-shadow:inset 0 0 0 6px #320b02,inset 0 0 0 7px var(--gold)}
+.orn{font-size:2.6rem;color:var(--gold);line-height:1}
+.hero .nm{font-family:'Cinzel',serif;font-size:2.2rem;letter-spacing:.1em;margin:10px 0;animation:rise 1.4s ease both}
+.hero .nm.b{animation-delay:.5s}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.flor{font-size:2rem;letter-spacing:.3em;opacity:.9;animation:sway 4s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(4deg) translateY(4px)}}
+.par{display:flex;gap:10px;justify-content:center;font-size:.95rem;margin:14px 0}.par div{flex:1}.par b{display:block;font-weight:600}
+.big{font-family:'Cormorant Garamond',serif;font-size:2rem;margin:6px 0}
+.dt{display:flex;align-items:center;justify-content:center;gap:16px;margin:16px 0;font-family:'Cinzel',serif}
+.dt i{width:1px;height:34px;background:var(--gold)}.dt .d{font-size:2.4rem}.dt small{letter-spacing:.2em;font-size:.7rem}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 14px}
+.gal label{flex:0 0 78%;aspect-ratio:3/4;border-radius:18px;scroll-snap-align:center;background:#7a2417 center/cover;border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;padding:20px;font-size:.95rem;cursor:pointer}
+.row{display:flex;justify-content:center;gap:28px;font-family:'Cinzel',serif;font-size:.8rem}.row b{display:block;font-size:1.1rem;margin-top:4px}
+.cd{display:flex;gap:8px;justify-content:center;margin:12px 0}.cd div{background:var(--paper);border:1px solid var(--gold);border-radius:10px;padding:10px 6px;min-width:64px}.cd b{display:block;font-family:'Cinzel',serif;font-size:1.5rem}.cd small{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase}
+.cal{background:var(--paper);border:2px solid var(--gold);border-radius:14px;padding:14px;margin:16px 0}
+.cal table{width:100%;border-collapse:collapse;font-size:.95rem}.cal td,.cal th{padding:7px 0;font-weight:400}.cal th{font-size:.7rem;opacity:.7}
+.cal .on{background:var(--wine);color:var(--on-wine);border-radius:50%;display:inline-block;width:30px;height:30px;line-height:30px;animation:pulse 1.8s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(184,137,58,.35)}}
+a{color:inherit}
+.btn{display:inline-block;background:var(--wine);color:var(--on-wine);border:1px solid var(--gold);border-radius:30px;padding:12px 26px;font-family:'Cinzel',serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer;margin-top:8px}
+.btn.g{background:#25D366;border-color:#25D366;color:#fff}.dark .btn{background:#f6eada;color:#6a2005}.dark .btn.g{background:#25D366;color:#fff}
+.sw{display:flex;gap:14px;justify-content:center;margin-top:10px}.sw i{width:44px;height:44px;border-radius:50%;border:2px solid var(--gold)}
+.tl{position:relative;text-align:left;margin:0 auto;max-width:340px}.tl:before{content:"";position:absolute;left:92px;top:8px;bottom:8px;width:2px;background:var(--gold)}
+.tl div{display:flex;align-items:center;margin:18px 0}.tl b{width:78px;font-family:'Cinzel',serif;font-size:.9rem}.tl i{width:12px;height:12px;border-radius:50%;background:var(--gold);border:2px solid var(--on-wine);margin:0 16px 0 8px;flex:none;z-index:1}
+input,textarea{width:100%;padding:13px;margin:7px 0;border-radius:12px;border:1px solid var(--gold);background:transparent;color:inherit;font:inherit}
+::placeholder{color:inherit;opacity:.6}
+.gift{font-size:5rem;cursor:pointer;display:inline-block;animation:sway 2.5s infinite}
+.fade{opacity:0;transform:translateY(26px);transition:all .9s ease}.fade.in{opacity:1;transform:none}
+.note{font-size:.8rem;opacity:.75;margin-top:8px}
+h2{color:var(--hd)}h2:after{content:"◆";display:block;color:var(--gold);font-size:.7rem;margin-top:8px;letter-spacing:0}
+.dark h2{color:var(--gold)}
+.hero{position:relative}
+section:before,section:after,.hero:before,.hero:after{position:absolute;font-size:2.1rem;opacity:.92;pointer-events:none;z-index:1}
+section:before,.hero:before{content:"🌹🌿";top:4px;left:6px;transform:rotate(-12deg)}
+section:after,.hero:after{content:"🌿🌹";bottom:4px;right:6px;transform:rotate(-12deg)}
+.hero .nm{color:#f6eada}
+.cd b{color:var(--rose)}.cal th{color:var(--rose);opacity:1}
+.sw i{box-shadow:0 3px 8px rgba(0,0,0,.25)}
+.gal label{background-image:linear-gradient(160deg,#8b4428,#6a2005);color:#f6eada}
+</style>
+</head>
+<body>
+<canvas id="petals"></canvas>
+
+<div class="hero"><div class="arch">
+  <div class="orn">❦</div><div class="cin" style="font-size:.7rem">The wedding of</div>
+  <div class="nm" id="g1">Himanshu</div><div class="flor">🌹🌸🌹</div><div class="nm b" id="b1">Kavya</div>
+</div></div>
+
+<section class="fade">
+  <h2>Ceremony Info</h2>
+  <div class="par"><div>Mr. &amp; Mrs.<b>Ramesh Khanna</b><b>Rekha Khanna</b></div><div>Mr. &amp; Mrs.<b>Manoj Bansal</b><b>Seema Bansal</b></div></div>
+  <p class="cin" style="font-size:.8rem">We joyfully announce<br>the wedding of our children</p>
+  <div class="big" id="g2">Himanshu Khanna</div><div class="flor" style="font-size:1.3rem">&amp;</div><div class="big" id="b2">Kavya Bansal</div>
+  <p class="cin" style="font-size:.8rem;margin-bottom:0">Wedding Ceremony at<br><span id="v1">The Centrum Lucknow</span></p>
+  <p style="font-size:1.4rem;margin:6px 0">20:00</p>
+  <div class="dt"><small>MONDAY</small><i></i><span class="d">27</span><i></i><small>DECEMBER<br>2027</small></div>
+  <div class="flor">🌸🌺🌸</div>
+</section>
+
+<section class="dark"><div class="fade">
+  <h2>Photo Gallery</h2>
+  <div class="gal">
+    <label for="p1">📷 Tap to add photo</label><label for="p2">📷 Tap to add photo</label><label for="p3">📷 Tap to add photo</label>
+  </div>
+  <input type="file" id="p1" accept="image/*" hidden><input type="file" id="p2" accept="image/*" hidden><input type="file" id="p3" accept="image/*" hidden>
+  <div class="note">Swipe to see more →</div>
+</div></section>
+
+<section class="fade">
+  <h2 style="margin-bottom:6px">Reception Info</h2>
+  <p class="cin" style="font-size:.75rem">The reception will take place at:</p>
+  <p style="font-size:1.4rem;margin:4px 0">20:00</p>
+  <div class="dt"><small>MONDAY</small><i></i><span class="d">27</span><i></i><small>DECEMBER<br>2027</small></div>
+  <div class="row"><span>WELCOME<b>20:30</b></span><span>RECEPTION<b>21:30</b></span></div>
+  <h2 style="margin:30px 0 8px">Countdown</h2>
+  <div class="cd"><div><b id="cD">0</b><small>Days</small></div><div><b id="cH">0</b><small>Hrs</small></div><div><b id="cM">0</b><small>Min</small></div><div><b id="cS">0</b><small>Sec</small></div></div>
+  <div class="cal"><div class="cin" style="margin-bottom:8px">December 2027</div><table id="cal"></table></div>
+  <a class="btn" id="gcal" target="_blank" rel="noopener">Add to Calendar</a>
+  <div><a class="btn g" id="rsvp" style="margin-top:14px">Confirm Attendance</a></div>
+</section>
+
+<section class="fade">
+  <h2>Wedding Reception Venue</h2>
+  <p>The Centrum Lucknow</p>
+  <a class="btn" id="map" target="_blank" rel="noopener">📍 Get Directions</a>
+</section>
+
+<section class="fade">
+  <h2>Dress Code</h2><p>Party Attire</p>
+  <div class="sw"><i style="background:#264428"></i><i style="background:#567055"></i><i style="background:#c4e0c4"></i></div>
+</section>
+
+<section class="dark"><div class="fade">
+  <h2>Wedding Day Schedule</h2>
+  <div class="tl">
+    <div><b>20:00</b><i></i>Baraat Welcome</div><div><b>20:30</b><i></i>Arrival of Guests</div>
+    <div><b>21:00</b><i></i>Varmala</div><div><b>21:30</b><i></i>Dinner</div>
+    <div><b>23:00</b><i></i>Music and Dance</div><div><b>00:00</b><i></i>Pheras</div><div><b>01:30</b><i></i>Vidaai</div>
+  </div>
+</div></section>
+
+<section class="dark" style="padding-top:0"><div class="fade">
+  <h2>Send Your Wishes</h2>
+  <input id="n" placeholder="Enter your name*">
+  <textarea id="m" rows="4" placeholder="Enter your wishes*"></textarea>
+  <button class="btn g" id="send" style="border:0">💬 Send on WhatsApp</button>
+  <div class="note">Opens WhatsApp with your message ready to send to the couple.</div>
+</div></section>
+
+<section class="fade">
+  <h2>Gift Box</h2>
+  <div class="gift" id="gift">🎁</div>
+  <p id="gt" class="note">Tap to open</p>
+  <p style="font-style:italic">Your presence would be the greatest gift we could receive!</p>
+  <div class="flor">🌹🌸🌹</div>
+</section>
+
+<script>
+var CFG={groom:"Himanshu",bride:"Kavya",date:new Date("2027-12-27T20:00:00"),venue:"The Centrum Lucknow",phone:"919999999999"};
+var $=function(i){return document.getElementById(i)};
+// countdown
+function tk(){var s=Math.max(0,Math.floor((CFG.date-new Date())/1000));
+$("cD").textContent=Math.floor(s/86400);$("cH").textContent=Math.floor(s%86400/3600);$("cM").textContent=Math.floor(s%3600/60);$("cS").textContent=s%60}
+tk();setInterval(tk,1000);
+// calendar Dec 2027 (1st is Wednesday)
+var h="<tr>"+"MTWTFSS".split("").map(function(x){return"<th>"+x+"</th>"}).join("")+"</tr><tr>",c=2;
+for(var i=0;i<2;i++)h+="<td></td>";
+for(var d=1;d<=31;d++){h+="<td>"+(d==27?'<span class="on">27</span>':d)+"</td>";c++;if(c==7&&d<31){h+="</tr><tr>";c=0}}
+$("cal").innerHTML=h+"</tr>";
+$("gcal").href="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent("Himanshu & Kavya Wedding")+"&dates=20271227T143000Z/20271227T200000Z&location="+encodeURIComponent(CFG.venue);
+$("map").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(CFG.venue);
+// WhatsApp (number is not displayed anywhere on the page)
+function wa(t){window.open("https://wa.me/"+CFG.phone+"?text="+encodeURIComponent(t),"_blank")}
+$("send").onclick=function(){var n=$("n").value.trim(),m=$("m").value.trim();if(!n||!m){alert("Please enter your name and wishes 🙂");return}wa("Wishes from "+n+":\n"+m)};
+$("rsvp").onclick=function(){var n=$("n").value.trim()||prompt("Your name?");if(n)wa("Hi! This is "+n+". I'm happy to confirm my attendance at the wedding on 27 December 2027. 🎉")};
+// gift
+var gs=["Wishing you a lifetime of love 💞","May your journey be filled with joy 🌸","Blessings to the happy couple 🙏"],gi=0;
+$("gift").onclick=function(){$("gift").textContent="💝";$("gt").textContent=gs[gi++%3]};
+// gallery uploads (visible in the viewer's own browser)
+["p1","p2","p3"].forEach(function(id){$(id).onchange=function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){var l=document.querySelector('label[for="'+id+'"]');l.style.backgroundImage="url("+r.result+")";l.textContent=""};r.readAsDataURL(f)}});
+// scroll reveal
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting)x.target.classList.add("in")})},{threshold:.15});
+document.querySelectorAll(".fade").forEach(function(e){io.observe(e)});
+// petals
+var cv=$("petals"),x=cv.getContext("2d"),P=[],E=["🌸","🌺","🌹","🌷","💮"];
+function rs(){cv.width=innerWidth;cv.height=innerHeight}rs();onresize=rs;
+for(var i=0;i<26;i++)P.push({x:Math.random()*innerWidth,y:Math.random()*-innerHeight,s:14+Math.random()*14,v:.6+Math.random()*1.1,w:Math.random()*6,e:E[i%5],r:Math.random()*6});
+(function f(){x.clearRect(0,0,cv.width,cv.height);P.forEach(function(p){p.y+=p.v;p.w+=.02;p.x+=Math.sin(p.w)*.8;p.r+=.01;if(p.y>cv.height+30){p.y=-30;p.x=Math.random()*cv.width}x.save();x.translate(p.x,p.y);x.rotate(p.r);x.font=p.s+"px serif";x.fillText(p.e,0,0);x.restore()});requestAnimationFrame(f)})();
+</script>
+</body>
+</html>
